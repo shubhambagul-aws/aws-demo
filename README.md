@@ -1,2 +1,1 @@
-# aws-demo
-AWSDemo
+print("Hello, World!")
